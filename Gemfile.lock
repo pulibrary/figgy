@@ -1097,7 +1097,7 @@ GEM
       reline
     recipient_interceptor (0.3.3)
       mail
-    redis (6.1.0)
+    redis (6.1.1)
       redis-client (= 0.31.0)
     redis-client (0.31.0)
       connection_pool
