@@ -7,6 +7,21 @@ export const treeState = {
   saveState: "NOT_SAVED",
 }
 
+// Helper functions to traverse the live state without cloning
+function findNodeById(folders, id) {
+  if (id === null || id === undefined) return null
+  const targetId = String(id)
+
+  for (const item of folders) {
+    if (String(item.id) === targetId) return item
+    if (item.folders?.length) {
+      const found = findNodeById(item.folders, targetId)
+      if (found) return found
+    }
+  }
+  return null
+}
+
 export const treeMutations = {
   APPLY_TREE_STATE(state) {
     state.modified = false
