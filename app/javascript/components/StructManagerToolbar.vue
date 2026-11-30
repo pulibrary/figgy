@@ -254,11 +254,8 @@ export default {
     isSaveDisabled: function () {
       if (this.tree.saveState === 'SAVING') {
         return true
-      } else if (this.tree.modified) {
-        return false
-      } else {
-        return true
       }
+      return false
     },
     isZoomDisabled: function () {
       if (this.gallery.selected.length === 1) {

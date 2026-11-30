@@ -143,7 +143,6 @@
 import { VueDraggable } from 'vue-draggable-plus'
 import mixin from './structMixins.js'
 import store from '../store/index.js'
-// import { mapState } from 'vuex'
 import IconDragHandle from './IconDragHandle.vue'
 
 export default {
@@ -208,18 +207,6 @@ export default {
     tree () {
       return this.activeStore.state.tree
     },
-    gallery () {
-      return this.activeStore.state.gallery
-    },
-    zoom () {
-      return this.activeStore.state.zoom
-    },
-    selectedIdsSet () {
-      return this.activeStore.getters.selectedIdsSet || new Set()
-    },
-    disabledIdsSet () {
-      return this.activeStore.getters.disabledIdsSet || new Set()
-    },
     rootNodeSelected: function () {
       return this.tree.selected === this.tree.structure.id
     },
@@ -247,7 +234,6 @@ export default {
       return this.disabledIds.has(id)
     },
     isSelected: function (id) {
-      // To-Do: get Tree Items selected
       if (this.rootNodeSelected) {
         return true
       }

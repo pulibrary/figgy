@@ -112,7 +112,6 @@
         </div>
         <tree  
           class="firstul"
-          :id="rootTreeId"
           :collapse-list="collapseList"
           :selected-ids="selectedIdsSet"
           :disabled-ids="disabledIdsSet"
