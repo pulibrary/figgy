@@ -1,5 +1,5 @@
 class LocalFixityJob < ApplicationJob
-  queue_as :super_low
+  queue_as :low
   delegate :query_service, to: :metadata_adapter
   attr_reader :file_set_id, :file_object, :target_file
 
