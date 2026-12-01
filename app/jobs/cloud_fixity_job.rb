@@ -1,5 +1,5 @@
 class CloudFixityJob < ApplicationJob
-  queue_as :super_low
+  queue_as :low
   delegate :query_service, to: :change_set_persister
 
   attr_reader :preservation_object_id, :child_property, :child_id, :fixity_status
