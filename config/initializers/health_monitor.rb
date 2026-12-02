@@ -12,7 +12,9 @@ Rails.application.config.after_initialize do
     config.cache
     config.database
 
-    config.add_custom_provider(CheckOverrides::Redis)
+    config.add_custom_provider(CheckOverrides::Redis).configure do |provider_config|
+      provider_config.critical = false
+    end
     config.add_custom_provider(SolrStatus).configure do |provider_config|
       provider_config.critical = false
     end
