@@ -35,7 +35,7 @@ commands:
       - attach_workspace:
           at: '~/figgy'
       - node/install:
-          install-yarn: true
+          install-pnpm: true
           node-version: '24.16.0'
       - run:
           name: Check current version of node
@@ -93,7 +93,7 @@ jobs:
       - browser-tools/install_firefox
       - checkout
       - node/install:
-          install-yarn: true
+          install-pnpm: true
           node-version: '24.16.0'
       - run:
           name: Check current version of node
@@ -101,32 +101,33 @@ jobs:
       # Restore Cached Dependencies
       - restore_cache:
           keys:
-            - figgy-{{ checksum "Gemfile.lock" }}-{{ checksum "yarn.lock" }}-20260624
+            - figgy-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}-20260624
+            - figgy-pnpm-{{ checksum "pnpm-lock.yaml" }}-20260624
       # Install Bundler
       - run: gem install bundler -v '2.6.9'
       # Bundle install dependencies
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: figgy-{{ checksum "Gemfile.lock" }}-{{ checksum "yarn.lock" }}-20260624
+          key: figgy-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}-20260624
           paths:
             - ./vendor/bundle
       - run:
           name: Configure Mapnik repository
           command: "npm config set //npm.pkg.github.com/:_authToken ${GITHUB_PACKAGE_TOKEN} && npm config set @mapnik:registry https://npm.pkg.github.com"
       - run:
-          name: Install NPM Dependencies via Yarn
-          command: yarn install --frozen-lockfile
+          name: Install NPM Dependencies via pnpm
+          command: pnpm install --frozen-lockfile
       - run:
-          name: Install Cloud Fixity NPM Dependencies via Yarn
+          name: Install Cloud Fixity NPM Dependencies via pnpm
           command: |
             cd cloud_fixity
-            yarn install --frozen-lockfile
+            pnpm install --frozen-lockfile
       - save_cache:
-          name: Save Yarn Package Cache
-          key: figgy-yarn-{{ checksum "yarn.lock" }}-20260624
+          name: Save pnpm Package Cache
+          key: figgy-pnpm-{{ checksum "pnpm-lock.yaml" }}-20260624
           paths:
-            - ~/.cache/yarn
+            - ~/.local/share/pnpm/store
       - persist_to_workspace:
           root: '~/figgy'
           paths: '*'
@@ -135,13 +136,13 @@ jobs:
     parallelism: 4
     steps:
       - pre-test-steps
-      - run: yarn test
+      - run: pnpm test
       - run:
           name: Run Cloud Fixity tests
           command: |
             cd cloud_fixity
-            yarn install
-            yarn test
+            pnpm install
+            pnpm test
       - run:
           name: Run rspec in parallel
           command: |
@@ -204,7 +205,7 @@ jobs:
       - attach_workspace:
           at: '~/figgy'
       - node/install:
-          install-yarn: true
+          install-pnpm: true
           node-version: '24.16.0'
       - run:
           name: Check current version of node
@@ -214,7 +215,7 @@ jobs:
       - run: bundle install
       - run: bundle exec spring stop
       - run: bundle exec rake rubocop
-      - run: yarn lint
+      - run: pnpm lint
 workflows:
   version: 2
   build_accept_deploy:

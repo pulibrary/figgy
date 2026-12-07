@@ -37,23 +37,23 @@ Follow these steps the first time you clone this project to run in dev or test.
 #### Install Package Dependencies
 
 - First follow package setup for Mac M series processors (below) if needed
-- Then run `./bin/setup` to ensure that required dependencies via homebrew, pip, bundler, and yarn.
+- Then run `./bin/setup` to ensure that required dependencies via homebrew, pip, bundler, and pnpm.
 
-Remember you'll need to run `bundle install` and `yarn install` on an ongoing basis as dependencies are updated.
+Remember you'll need to run `bundle install` and `pnpm install` on an ongoing basis as dependencies are updated.
 
 ##### Package Setup for Mac M Series Processors
 
-Mapnik currently isn't supported by M-series processors, so `yarn install` above will
+Mapnik currently isn't supported by M-series processors, so `pnpm install` above will
 fail. To get this working, do the following:
 
 1. $ arch -x86_64 /bin/zsh --login
 1. you can validate that it's running the right architecture now by viewing the output of the `arch` command
 1. `asdf uninstall nodejs`
-1. `asdf uninstall yarn`
-1. `rm ~/.asdf/shims/yarn`
+1. `asdf uninstall pnpm`
+1. `rm ~/.asdf/shims/pnpm`
 1. `asdf install nodejs`
-1. `npm install -g yarn`
-1. `yarn install`
+1. `npm install -g pnpm`
+1. `pnpm install`
 1. open a new Terminal or otherwise go back to the arm64 arch.
 1. Add the following to `~/.zshrc` or `~/.zshrc.local`:
 ```
@@ -81,7 +81,7 @@ Follow these steps every time you start new work in this project in dev or test
 ### Running tests
 
 - Run ruby test suite synchronously (takes a long time): `bundle exec rspec`
-- Run javascript test suite: `yarn test`
+- Run javascript test suite: `pnpm test`
 
 ##### Feature Tests
 

@@ -61,7 +61,6 @@
     "python":         "3.9.1",
     "lastpass-cli":   "latest",
     "tippecanoe":     "2.35.0",
-    "yarn":           "1.22.10",
     "openjpeg":       "latest",
     "openssh":        "latest",
     "podman":         "4.9.3",
@@ -91,7 +90,7 @@
       "setup": [
         "bin/setup_credentials",
         "bundle install",
-        "yarn install"
+        "pnpm install"
       ]
     }
   }
