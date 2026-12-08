@@ -274,9 +274,6 @@ importers:
       unfetch:
         specifier: ^5.0.0
         version: 5.0.0
-      uppy:
-        specifier: ^6.0.0
-        version: 6.0.8
       vue:
         specifier: ^3.4.21
         version: 3.5.46(typescript@6.0.3)
@@ -933,9 +930,6 @@ packages:
     resolution: {integrity: sha512-GYzxSL3y9XlhwamBLkHT1y2jFrRsHkZZ1jNctn8NeMNyTtIbMK1Qf0f1koHkDdW+MwOUowCmpm8zP6ZpQ36G5w==}
     engines: {node: '>=22'}
 
-  '@transloadit/types@4.5.0':
-    resolution: {integrity: sha512-88ORTnR2q/oysKkbvCLVy4QBEGgHRPulY09sv96eXSEK4M3tbEFbAe80P9U1dVHVB0gcUOBPi8aDOC3kGjRqPg==}
-
   '@types/chai@5.2.3':
     resolution: {integrity: sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==}
 
@@ -1016,104 +1010,11 @@ packages:
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@uppy/audio@4.0.2':
-    resolution: {integrity: sha512-ifIUGW0Sx0485ldGFFsedJldKnxnCELJGnmLBRiVSBfcQhB5Xr7zuKhYVkakZo4yFhX1s0nr3xDbpSIFjHFx5g==}
-    peerDependencies:
-      '@uppy/core': ^6.3.0
-
-  '@uppy/aws-s3@6.3.1':
-    resolution: {integrity: sha512-ogcIHPniPlse3MDey3ubopnGvZwyXVB+MzNjZib12VZEabZ4QHCTHRj7qt+DRh5TZLMJiIp/TOkTuMvjZpcY+g==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/box@5.0.1':
-    resolution: {integrity: sha512-afLnawjopza4oGqaQO04XcjJgjiL8LYSd1UJonARHLHJSVSFcbf6xAAwINhhebn+xKAgqlTuXxn6IVlSuZQAAA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/compressor@4.0.1':
-    resolution: {integrity: sha512-gGRPGgqeEK/pN22AgKSJpdj783eBAEjMJvxo9SCoY/9vjrDJURAn5AYDXHfhkKarwwQ86NtsaCnhc6zJ1gChFw==}
-    peerDependencies:
-      '@uppy/core': ^6.3.0
-
   '@uppy/core@6.3.2':
     resolution: {integrity: sha512-xZOazr4P59wwEeGJVktH67/0D0OzWy3HbsdCKi368JKzSNgTmDHv2FvGbFqcNY4b3K3j09ji+AwE6Oif7IvTmg==}
 
-  '@uppy/dashboard@6.0.3':
-    resolution: {integrity: sha512-n8C/eFEApJSil3SX16+TRf+UdFILsxQaGkz1Izfw1QeMK/e6K3aqyBYQaq5Y2jULFPyJA0eYVCxn3xMq0uPJXg==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
   '@uppy/drag-drop@6.0.2':
     resolution: {integrity: sha512-6VORNkp2cWiCAQQ5Te3/MJwJPTEmNpuczqQrWEcmMxaxHB5ZsSuRjXEGOFoaXmlII1CTDIR+2drtgKiqw3UtNg==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/drop-target@5.0.2':
-    resolution: {integrity: sha512-ApDnuUOIK2IrdrKjvQMWdymEtwY1L5tpME83/iiK2SId0WP9doXFCHw6ntihn3nQOe1ogZbhLzW1345qCiyNZA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/dropbox@6.0.1':
-    resolution: {integrity: sha512-FvcCtsB5T70YVbfMho4SFjxxNyAZ8osmdA+e3jeyXlgNcLS7qctjJa9D9fFOr3fxa9hHUI1Jo3pUpad9lcTkBw==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/facebook@6.0.1':
-    resolution: {integrity: sha512-SzsqLNUJr8uqpPBg+cgGlYaTLDLBn/5XwDCwOKBJVWcNXqcygujLTMBnLRE98is0WZs3IYO1I410XkmrpXcTow==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/form@6.0.0':
-    resolution: {integrity: sha512-/9qbHgRe2u9sxrLO0GrPzSXOlrn0ROt3BbJdMKE992Ok8AjRTtvnoUX+qKcYmcZ6uBNXgToKIFUc1hWkcWeC6g==}
-    peerDependencies:
-      '@uppy/core': ^6.0.0
-
-  '@uppy/golden-retriever@6.0.1':
-    resolution: {integrity: sha512-9BaE1bMU0QtzQc+MjIHU9ImtZlg7/2+KTJAXxsvoo7Tpnm5MRFo38hg58+pm5xynmfmYUQw3pxH0posDV3calA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/google-drive-picker@2.0.1':
-    resolution: {integrity: sha512-ZQ2n9r3Paur2HL1o0Ky8ffwP96NCTYmS9Z/fc8e6q7Re/msKqV2lkZqQ9IZgJ+6lN0pYNjFwCpQeCMxmIp5T2w==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/google-drive@6.0.2':
-    resolution: {integrity: sha512-uhwxNWlzuHMDFp2/fp/9t1Jq1OfV/qzHyo+6ptqn/3Lib5PmhNozZ8e8s/rkXnSpsIsSkHIJeilFMC9lUz1yBQ==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/google-photos-picker@2.0.1':
-    resolution: {integrity: sha512-qozGbYqT4salhaofQSN7yK+MbSxJoBC0mGWQIJZbeEMAQwDQj6lj0R6efuU2irK36dPaXGIS+U7cYpMV5qJNMg==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/image-editor@5.0.1':
-    resolution: {integrity: sha512-q827/7fw88KPgGdckxGQrLBkdrTaJwwdRGoBqUp7xm3TIBojqLhPuTMC5m4gWuKGDXg8iepeKwZ4gFwcFy7n2g==}
-    peerDependencies:
-      '@uppy/core': ^6.3.0
-
-  '@uppy/image-generator@2.0.1':
-    resolution: {integrity: sha512-TW+MjqHjtt+bPUxgknADDoo0Noft0T66PwVzwP0PSlBKNYhp4J8nMIQ1lxC4DmupMZ89NND3PFHdD1jcqYXYYw==}
-    peerDependencies:
-      '@uppy/core': ^6.3.0
-
-  '@uppy/locales@5.3.2':
-    resolution: {integrity: sha512-DEHclK0QKemrYTKxX5pfNdMxq7UtlBZsoGDqV6d6gGB7RrSqDxfuuW9n5FuNWosO+/xqj8R4RF+Dtn97QgdJog==}
-
-  '@uppy/onedrive@6.0.1':
-    resolution: {integrity: sha512-+JpeEjR/jv8dWV0f0/Bogmq2WUd/RbV/9tEfKiVNnucaguKSdM5wuMD0OnXEFFTtQXdmvvrEOZkOxCYkBRCZWA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/remote-sources@4.0.0':
-    resolution: {integrity: sha512-lY3Aq5O6R4wH1t7LqX3EsjcnLDA+s+oErd1bUR9ELPVpVGyfrfUBgQJTSo0LPI4XyfVXfM5kiZO0Jt2gNexMpQ==}
-    peerDependencies:
-      '@uppy/core': ^6.0.0
-
-  '@uppy/screen-capture@6.0.3':
-    resolution: {integrity: sha512-7hRTme2hesUUcgm9tyo/0KqzAx7I3DCwGcEvi1zGu7sYl+ttlhiMjOiZyuaAM/yHU+u0hyfGXx7E+t6b8Wae/Q==}
     peerDependencies:
       '@uppy/core': ^6.3.1
 
@@ -1122,48 +1023,8 @@ packages:
     peerDependencies:
       '@uppy/core': ^6.3.0
 
-  '@uppy/thumbnail-generator@6.0.2':
-    resolution: {integrity: sha512-xsMdxEMTsiT3DTq0NiJGALXOGKjayEPJ62jo3vONow3ENWBzrH/e9eRROW6zMsFYZjGVEUzEn7hliCf9fz8FuA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.2
-
-  '@uppy/transloadit@6.1.0':
-    resolution: {integrity: sha512-O9/3mc7rpI56OxlRVE6P1UeJlMcKon+QqyU7F9sfRy7wpdl5nJNqx49wGSIcctTXSEVwWj4EJeoYlDZ53X5Gsg==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
   '@uppy/tus@6.0.1':
     resolution: {integrity: sha512-svsbIJlVqKoudatxuFf+o7SiK/kklbcQiKDuIoTBfaHKNYJnfDvPjn16iHzQ0kyh6GfBmrc7NHUXXgv5sC6UWw==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/unsplash@6.0.1':
-    resolution: {integrity: sha512-vYk8eXhZz03VCgc1O+fEjeDSW7zpzv86Kv6Uy4QWC8zgrmKr9oodC+QesiaUVlcbBCn1pV8K1xM5jupQ12s+tA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/url@6.0.2':
-    resolution: {integrity: sha512-PWJ0n0ti1r0khR2trQcDgMMqLWixohb349dRsHp97sp9ZpyrCuqy342doXtjb8QkW0tNvgISqcsShiENK+/vIA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.0
-
-  '@uppy/webcam@6.0.3':
-    resolution: {integrity: sha512-U/v0jchJLojoARPXYz4WQ6CDf7VJvSAfXKNfSUQ4mESFxCjQXVfh/kcsD4MC/Zd4fTvNJS2L0jHRuM0ukS5Erw==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/webdav@2.0.2':
-    resolution: {integrity: sha512-4isgGTI6R/5lNYStgoWNVQ5t8YgcTEzHKSlh3LFRDi2igZsfm7f4NCzygtx4Gmyk86C1amVcKOti5TRSiYSKlA==}
-    peerDependencies:
-      '@uppy/core': ^6.3.1
-
-  '@uppy/xhr-upload@6.0.1':
-    resolution: {integrity: sha512-4G5COa9yu6LZkYBupbDm02Rn8WloHw8wor+RiPNpQ1+Vdgk4MD5iFurRE4cHRzXjzDibFKeJH1B4qK5hKqaQnw==}
-    peerDependencies:
-      '@uppy/core': ^6.2.0
-
-  '@uppy/zoom@5.0.1':
-    resolution: {integrity: sha512-FXG55ZDvc4M4okYMZsWFxucjacGSUl5BlRqGaMeeEY3x323IhlRKHKqvOaH8IikcqkyM5taFa6+g5sRmrPNBZA==}
     peerDependencies:
       '@uppy/core': ^6.3.1
 
@@ -1457,9 +1318,6 @@ packages:
   bl@4.1.0:
     resolution: {integrity: sha512-1W07cM9gS6DcLperZfFSj+bWLtaPGSOHWhPiGzXmvVJbRLdG82sH/Kn8EtW1VqWVA54AKf2h5k5BbnIbwF3h6w==}
 
-  blueimp-canvas-to-blob@3.29.0:
-    resolution: {integrity: sha512-0pcSSGxC0QxT+yVkivxIqW0Y4VlO2XSDPofBAqoJ1qJxgH9eiUDLv50Rixij2cDuEfx4M6DpD9UGZpRhT5Q8qg==}
-
   boolbase@1.0.0:
     resolution: {integrity: sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww==}
 
@@ -1549,13 +1407,6 @@ packages:
   commander@2.20.3:
     resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
 
-  component-emitter@2.0.0:
-    resolution: {integrity: sha512-4m5s3Me2xxlVKG9PkZpQqHQR7bgpnN7joDMJ4yvVkVXngjoITG76IaZmzmywSeRTeTpc6N6r3H3+KyUurV8OYw==}
-    engines: {node: '>=18'}
-
-  compressorjs@1.4.0:
-    resolution: {integrity: sha512-cfBWoYc4EkIgsbphT7R0SwSHHY+zGSMBaBK0e0T+iPJejKpsIyco3OoQUdH6ghTVrH2bysXjhlO5zTDPJWzSmQ==}
-
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
@@ -1564,9 +1415,6 @@ packages:
 
   core-js@3.51.0:
     resolution: {integrity: sha512-7bDKx/5jm5MxzsXxc93g6Z2+4ZsuT/MddrfRmTDJNAkWsYWHU8EVNEsBiIEWnMAMCHMmRfUEjkuo3jeNBOIHRw==}
-
-  cropperjs@1.7.0:
-    resolution: {integrity: sha512-AkGnZxr7xAJBa63ObXq5ZKLkh9c8wisC+Ym8VzIDn3KZ+6qRTbBnOl2w2dFOTMzLP5IcfOpEK9PICDywNXhncg==}
 
   cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
@@ -1902,9 +1750,6 @@ packages:
     resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
     engines: {node: '>=0.8.x'}
 
-  exifr@7.1.3:
-    resolution: {integrity: sha512-g/aje2noHivrRSLbAUtBPWFbxKdKhgj/xr1vATDdUXPOFYJlQ62Ft0oy+72V6XLIpDJfHs6gXLbBLAolqOXYRw==}
-
   expect-type@1.4.0:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
@@ -1984,9 +1829,6 @@ packages:
   generator-function@2.0.1:
     resolution: {integrity: sha512-SFdFmIJi+ybC0vjlHN0ZGVGHc3lgE0DxPAT0djjVg+kjOnSqclqmj0KQ7ykTOLP6YxoqOvuAODGdcHJn+43q3g==}
     engines: {node: '>= 0.4'}
-
-  get-form-data@3.0.0:
-    resolution: {integrity: sha512-1d53Kn08wlPuLu31/boF1tW2WRYKw3xAWae3mqcjqpDjoqVBtXolbQnudbbEFyFWL7+2SLGRAFdotxNY06V7MA==}
 
   get-intrinsic@1.3.0:
     resolution: {integrity: sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==}
@@ -2149,10 +1991,6 @@ packages:
     resolution: {integrity: sha512-n4ZT37wG78iz03xPRKJrHTdZbe3IicyucEtdRsV5yglwc3GyUfbAfpSeD0FJ41NbUNSt5wbhqfp1fS+BgnvDFQ==}
     engines: {node: '>= 0.4'}
 
-  is-blob@2.1.0:
-    resolution: {integrity: sha512-SZ/fTft5eUhQM6oF/ZaASFDEdbFVe89Imltn9uZr03wdKMcWNVYSMjQPFtg05QuNkt5l5c135ElvXEQG0rk4tw==}
-    engines: {node: '>=6'}
-
   is-boolean-object@1.2.2:
     resolution: {integrity: sha512-wa56o2/ElJMYqjCjGkXri7it5FbebW5usLw/nPmCMs5DeZ7eziSYZhSmPRn0txqeW4LnAmQQU7FgqLpsEFKM4A==}
     engines: {node: '>= 0.4'}
@@ -2199,9 +2037,6 @@ packages:
   is-map@2.0.3:
     resolution: {integrity: sha512-1Qed0/Hr2m+YqxnM09CjA2d/i6YZNfF6R2oRAOj36eUdS6qIV/huPJNSEpKbupewFs+ZsJlxsjjPbc0/afW6Lw==}
     engines: {node: '>= 0.4'}
-
-  is-mobile@5.0.0:
-    resolution: {integrity: sha512-Tz/yndySvLAEXh+Uk8liFCxOwVH6YutuR74utvOcu7I9Di+DwM0mtdPVZNaVvvBUM2OXxne/NhOs1zAO7riusQ==}
 
   is-negative-zero@2.0.3:
     resolution: {integrity: sha512-5KoIu2Ngpyek75jXodFvnafB6DJgr3u8uuK0LEZJjrU19DrMD3EVERaR8sjz8CCGgpZvxPl9SuE1GMVPFHx1mw==}
@@ -2992,9 +2827,6 @@ packages:
     resolution: {integrity: sha512-RJRdvCo6IAnPdsvP/7m6bsQqNnn1FCBX5ZNtFL98MmFF/4xAIJTIg1YbHW5DC2W5SKZanrC6i4HsJqlajw/dZw==}
     engines: {node: '>= 0.4'}
 
-  shallow-equal@3.1.0:
-    resolution: {integrity: sha512-pfVOw8QZIXpMbhBWvzBISicvToTiM5WBF1EeAUZDDSb5Dt29yl4AYbyywbJFSEsRUMr7gJaxqCdr4L3tQf9wVg==}
-
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
     engines: {node: '>=8'}
@@ -3206,9 +3038,6 @@ packages:
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
-
-  uppy@6.0.8:
-    resolution: {integrity: sha512-2YqQfgqHApa9dwdQoQ/lg/R72FsIFwW/VelQzydB9uj8V4VUAx5BQTeAOsspMRtLkuRRhAXl5BWasJhtfBP4Yw==}
 
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
@@ -3865,8 +3694,6 @@ snapshots:
 
   '@transloadit/prettier-bytes@2.0.0': {}
 
-  '@transloadit/types@4.5.0': {}
-
   '@types/chai@5.2.3':
     dependencies:
       '@types/deep-eql': 4.0.2
@@ -3951,31 +3778,6 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@uppy/audio@4.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/aws-s3@6.3.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      type-fest: 5.10.0
-
-  '@uppy/box@5.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/compressor@4.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@transloadit/prettier-bytes': 2.0.0
-      '@uppy/core': 6.3.2
-      compressorjs: 1.4.0
-
   '@uppy/core@6.3.2':
     dependencies:
       '@transloadit/prettier-bytes': 2.0.0
@@ -3991,120 +3793,7 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@uppy/dashboard@6.0.3(@uppy/core@6.3.2)':
-    dependencies:
-      '@transloadit/prettier-bytes': 2.0.0
-      '@uppy/core': 6.3.2
-      '@uppy/thumbnail-generator': 6.0.2(@uppy/core@6.3.2)
-      classnames: 2.5.1
-      lodash: 4.18.1
-      nanoid: 6.0.2
-      preact: 10.29.8
-      shallow-equal: 3.1.0
-    transitivePeerDependencies:
-      - preact-render-to-string
-
   '@uppy/drag-drop@6.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/drop-target@5.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-
-  '@uppy/dropbox@6.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/facebook@6.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/form@6.0.0(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      get-form-data: 3.0.0
-
-  '@uppy/golden-retriever@6.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      lodash: 4.18.1
-
-  '@uppy/google-drive-picker@2.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/google-drive@6.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/google-photos-picker@2.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/image-editor@5.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      cropperjs: 1.7.0
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/image-generator@2.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      '@uppy/transloadit': 6.1.0(@uppy/core@6.3.2)
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/locales@5.3.2':
-    dependencies:
-      '@uppy/core': 6.3.2
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/onedrive@6.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/remote-sources@4.0.0(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/box': 5.0.1(@uppy/core@6.3.2)
-      '@uppy/core': 6.3.2
-      '@uppy/dashboard': 6.0.3(@uppy/core@6.3.2)
-      '@uppy/dropbox': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/facebook': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/google-drive': 6.0.2(@uppy/core@6.3.2)
-      '@uppy/onedrive': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/unsplash': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/url': 6.0.2(@uppy/core@6.3.2)
-      '@uppy/zoom': 5.0.1(@uppy/core@6.3.2)
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/screen-capture@6.0.3(@uppy/core@6.3.2)':
     dependencies:
       '@uppy/core': 6.3.2
       preact: 10.29.8
@@ -4120,63 +3809,10 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@uppy/thumbnail-generator@6.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      exifr: 7.1.3
-
-  '@uppy/transloadit@6.1.0(@uppy/core@6.3.2)':
-    dependencies:
-      '@transloadit/types': 4.5.0
-      '@uppy/core': 6.3.2
-      '@uppy/tus': 6.0.1(@uppy/core@6.3.2)
-      component-emitter: 2.0.0
-
   '@uppy/tus@6.0.1(@uppy/core@6.3.2)':
     dependencies:
       '@uppy/core': 6.3.2
       tus-js-client: 4.3.1
-
-  '@uppy/unsplash@6.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/url@6.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      nanoid: 6.0.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/webcam@6.0.3(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      is-mobile: 5.0.0
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/webdav@2.0.2(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
-
-  '@uppy/xhr-upload@6.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-
-  '@uppy/zoom@5.0.1(@uppy/core@6.3.2)':
-    dependencies:
-      '@uppy/core': 6.3.2
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - preact-render-to-string
 
   '@vitejs/plugin-vue@6.0.11(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.4))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
@@ -4578,8 +4214,6 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  blueimp-canvas-to-blob@3.29.0: {}
-
   boolbase@1.0.0: {}
 
   brace-expansion@1.1.22:
@@ -4673,13 +4307,6 @@ snapshots:
 
   commander@2.20.3: {}
 
-  component-emitter@2.0.0: {}
-
-  compressorjs@1.4.0:
-    dependencies:
-      blueimp-canvas-to-blob: 3.29.0
-      is-blob: 2.1.0
-
   concat-map@0.0.1: {}
 
   config-chain@1.1.13:
@@ -4688,8 +4315,6 @@ snapshots:
       proto-list: 1.2.4
 
   core-js@3.51.0: {}
-
-  cropperjs@1.7.0: {}
 
   cross-spawn@7.0.6:
     dependencies:
@@ -5127,8 +4752,6 @@ snapshots:
 
   events@3.3.0: {}
 
-  exifr@7.1.3: {}
-
   expect-type@1.4.0: {}
 
   fast-deep-equal@3.1.3: {}
@@ -5200,8 +4823,6 @@ snapshots:
   functions-have-names@1.2.3: {}
 
   generator-function@2.0.1: {}
-
-  get-form-data@3.0.0: {}
 
   get-intrinsic@1.3.0:
     dependencies:
@@ -5363,8 +4984,6 @@ snapshots:
     dependencies:
       has-bigints: 1.1.0
 
-  is-blob@2.1.0: {}
-
   is-boolean-object@1.2.2:
     dependencies:
       call-bound: 1.0.4
@@ -5412,8 +5031,6 @@ snapshots:
       is-extglob: 2.1.1
 
   is-map@2.0.3: {}
-
-  is-mobile@5.0.0: {}
 
   is-negative-zero@2.0.3: {}
 
@@ -6114,8 +5731,6 @@ snapshots:
       es-errors: 1.3.0
       es-object-atoms: 1.1.2
 
-  shallow-equal@3.1.0: {}
-
   shebang-command@2.0.0:
     dependencies:
       shebang-regex: 3.0.0
@@ -6364,42 +5979,6 @@ snapshots:
       browserslist: 4.29.6
       escalade: 3.2.0
       picocolors: 1.1.1
-
-  uppy@6.0.8:
-    dependencies:
-      '@uppy/audio': 4.0.2(@uppy/core@6.3.2)
-      '@uppy/aws-s3': 6.3.1(@uppy/core@6.3.2)
-      '@uppy/box': 5.0.1(@uppy/core@6.3.2)
-      '@uppy/compressor': 4.0.1(@uppy/core@6.3.2)
-      '@uppy/core': 6.3.2
-      '@uppy/dashboard': 6.0.3(@uppy/core@6.3.2)
-      '@uppy/drag-drop': 6.0.2(@uppy/core@6.3.2)
-      '@uppy/drop-target': 5.0.2(@uppy/core@6.3.2)
-      '@uppy/dropbox': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/facebook': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/form': 6.0.0(@uppy/core@6.3.2)
-      '@uppy/golden-retriever': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/google-drive': 6.0.2(@uppy/core@6.3.2)
-      '@uppy/google-drive-picker': 2.0.1(@uppy/core@6.3.2)
-      '@uppy/google-photos-picker': 2.0.1(@uppy/core@6.3.2)
-      '@uppy/image-editor': 5.0.1(@uppy/core@6.3.2)
-      '@uppy/image-generator': 2.0.1(@uppy/core@6.3.2)
-      '@uppy/locales': 5.3.2
-      '@uppy/onedrive': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/remote-sources': 4.0.0(@uppy/core@6.3.2)
-      '@uppy/screen-capture': 6.0.3(@uppy/core@6.3.2)
-      '@uppy/status-bar': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/thumbnail-generator': 6.0.2(@uppy/core@6.3.2)
-      '@uppy/transloadit': 6.1.0(@uppy/core@6.3.2)
-      '@uppy/tus': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/unsplash': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/url': 6.0.2(@uppy/core@6.3.2)
-      '@uppy/webcam': 6.0.3(@uppy/core@6.3.2)
-      '@uppy/webdav': 2.0.2(@uppy/core@6.3.2)
-      '@uppy/xhr-upload': 6.0.1(@uppy/core@6.3.2)
-      '@uppy/zoom': 5.0.1(@uppy/core@6.3.2)
-    transitivePeerDependencies:
-      - preact-render-to-string
 
   uri-js@4.4.1:
     dependencies:

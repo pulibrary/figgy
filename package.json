@@ -40,7 +40,6 @@
     "sass": "^1.74.1",
     "trix": "^2.1.18",
     "unfetch": "^5.0.0",
-    "uppy": "^6.0.0",
     "vue": "^3.4.21",
     "vue-draggable-plus": "^0.3.5",
     "vue-loader": "^17.4.2",
