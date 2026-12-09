@@ -4,7 +4,7 @@ class IngestableFile < Valkyrie::Resource
   attribute :mime_type, Valkyrie::Types::String
   attribute :original_filename, Valkyrie::Types::String
   # Hash of attributes to apply to the FileSet created when ingesting this file.
-  attribute :container_attributes, Valkyrie::Types::Hash
+  attribute :container_attributes, Dry::Types["nominal.hash"]
   # Hash of attributes to apply to the FileMetadata node when ingesting this
   # file.
   attribute :node_attributes, Valkyrie::Types::Hash
