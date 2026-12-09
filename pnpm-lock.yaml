@@ -683,27 +683,27 @@ packages:
     resolution: {integrity: sha512-dEe5XUd64RQbxNxy2OzIkJnwNDWjVmSXjCd0A7zLirm7QJ/WWbmtDFIkfsiM4yt1cplqzG6oSivRYeWx1SM1yg==}
 
   '@mapnik/core-darwin-arm64@4.3.2':
-    resolution: {integrity: sha512-DMXr7Ec+NGiBs+N/iM5ocanCW0uodqSMPE3rdgiZ8qK8SR4AtanvCj7uD0zY4r/J7Wpn538neHUWm4sv0pvGcg==, tarball: https://npm.pkg.github.com/download/@mapnik/core-darwin-arm64/4.3.2/e5b4852e04ade9557513f45785c993a29b3f7752}
+    resolution: {integrity: sha512-DMXr7Ec+NGiBs+N/iM5ocanCW0uodqSMPE3rdgiZ8qK8SR4AtanvCj7uD0zY4r/J7Wpn538neHUWm4sv0pvGcg==}
     cpu: [arm64]
     os: [darwin]
 
   '@mapnik/core-darwin-x64@4.3.2':
-    resolution: {integrity: sha512-IP57GZu4BN1YcMEPqQsvMi5VTf6UPPeHarKUsaS6AXZHDRzgEjgJdG+IfT4HyVIgAnwTMbpo4pkd4R/VNuF33w==, tarball: https://npm.pkg.github.com/download/@mapnik/core-darwin-x64/4.3.2/946b8044c2ea8450b09583a79e15c13ec28de342}
+    resolution: {integrity: sha512-IP57GZu4BN1YcMEPqQsvMi5VTf6UPPeHarKUsaS6AXZHDRzgEjgJdG+IfT4HyVIgAnwTMbpo4pkd4R/VNuF33w==}
     cpu: [x64]
     os: [darwin]
 
   '@mapnik/core-linux-arm64@4.3.2':
-    resolution: {integrity: sha512-l8WNHUGzvW5lbYrH4QqHjaIb53WVUBcGrvC4wwWLzHa4VWqIQZf1sGEUkLdqT6Escl9voqErLp4Wsynm0GDasQ==, tarball: https://npm.pkg.github.com/download/@mapnik/core-linux-arm64/4.3.2/b15db54f441617114d80c28c1d96362019044809}
+    resolution: {integrity: sha512-l8WNHUGzvW5lbYrH4QqHjaIb53WVUBcGrvC4wwWLzHa4VWqIQZf1sGEUkLdqT6Escl9voqErLp4Wsynm0GDasQ==}
     cpu: [arm64]
     os: [linux]
 
   '@mapnik/core-linux-x64@4.3.2':
-    resolution: {integrity: sha512-D2tazK4eMI9O4t1nhKoQwMYfRevQ5ayW+J7yzdPyLWxnnql8yH92rXZs5BqRlt2tFwBTv7Jy7vKgKrFdnycSEg==, tarball: https://npm.pkg.github.com/download/@mapnik/core-linux-x64/4.3.2/8da2d748f75ec89f2edb988c1770817105fa2c59}
+    resolution: {integrity: sha512-D2tazK4eMI9O4t1nhKoQwMYfRevQ5ayW+J7yzdPyLWxnnql8yH92rXZs5BqRlt2tFwBTv7Jy7vKgKrFdnycSEg==}
     cpu: [x64]
     os: [linux]
 
   '@mapnik/mapnik@4.8.2':
-    resolution: {integrity: sha512-bpyhOsKSJ4XAdH1DDrvNnQx8a3DY/qKXv9MLoi2tMirGJEnMKVmGL2yCj1b/GPYJooBVk+Cixc5ZMHFGWvtx/g==, tarball: https://npm.pkg.github.com/download/@mapnik/mapnik/4.8.2/4f713c20f0975f1ca26186f7fc46d96b796e94a8}
+    resolution: {integrity: sha512-bpyhOsKSJ4XAdH1DDrvNnQx8a3DY/qKXv9MLoi2tMirGJEnMKVmGL2yCj1b/GPYJooBVk+Cixc5ZMHFGWvtx/g==}
     hasBin: true
 
   '@nulib/clover@4.12.3':
