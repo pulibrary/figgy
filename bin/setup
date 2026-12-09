@@ -14,5 +14,5 @@ brew install --cask lando
 
 ./bin/setup_credentials
 bundle install
-yarn install
+pnpm install
 

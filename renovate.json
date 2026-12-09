@@ -9,7 +9,8 @@
     "bundler",
     "nodenv",
     "npm",
-    "github-actions"
+    "github-actions",
+    "circleci"
   ],
   "timezone": "America/New_York",
   "lockFileMaintenance": {

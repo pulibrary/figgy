@@ -29,7 +29,7 @@ import OpenSeadragon from 'openseadragon'
 import { mapState, mapGetters } from 'vuex'
 /**
  * This is the Persistence and Deep Zoom pieces of the Order Manager interface.
- * Note: use `yarn add openseadragon` for deep zoom to work.
+ * Note: use `pnpm add openseadragon` for deep zoom to work.
  */
 export default {
   name: 'DeepZoom',

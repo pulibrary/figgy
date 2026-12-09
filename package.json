@@ -4,15 +4,22 @@
   "private": true,
   "scripts": {
     "test": "vitest run",
-    "lint": "yarn run eslint app/javascript/**/*.vue"
+    "lint": "eslint app/javascript/**/*.vue"
   },
   "dependencies": {
     "@mapnik/mapnik": "^4.6",
     "@nulib/clover": "^4.1.0",
     "@rails/actioncable": "^8.0.0",
+    "@uppy/core": "^6.3.2",
+    "@uppy/drag-drop": "^6.0.2",
+    "@uppy/status-bar": "^6.0.1",
+    "@uppy/tus": "^6.0.1",
     "@vitejs/plugin-vue": "^6.0.0",
     "ajv": "^8.18.0",
     "apollo-boost": "0.4.9",
+    "apollo-cache-inmemory": "^1.6.6",
+    "apollo-client": "^2.6.10",
+    "apollo-link-http": "^1.5.17",
     "axios": "^1.18.0",
     "canvas-confetti": "^1.6.0",
     "core-js": "^3.16.2",
@@ -33,8 +40,8 @@
     "sass": "^1.74.1",
     "trix": "^2.1.18",
     "unfetch": "^5.0.0",
-    "uppy": "^6.0.0",
     "vue": "^3.4.21",
+    "vue-draggable-plus": "^0.3.5",
     "vue-loader": "^17.4.2",
     "vue-select": "^v4.0.0-beta.6",
     "vue2-dropzone": "^3.6.0",
@@ -64,5 +71,5 @@
     "vitest": "^5.0.0",
     "vue-eslint-parser": "^10.3.0"
   },
-  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+  "packageManager": "pnpm@12.22.0"
 }
