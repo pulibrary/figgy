@@ -41,7 +41,7 @@
     "trix": "^2.1.18",
     "unfetch": "^5.0.0",
     "vue": "^3.4.21",
-    "vue-draggable-plus": "^0.3.5",
+    "vue-draggable-plus": "^0.6.0",
     "vue-loader": "^17.4.2",
     "vue-select": "^v4.0.0-beta.6",
     "vue2-dropzone": "^3.6.0",
@@ -71,5 +71,5 @@
     "vitest": "^5.0.0",
     "vue-eslint-parser": "^10.3.0"
   },
-  "packageManager": "pnpm@12.22.0"
+  "packageManager": "pnpm@12.27.0"
 }

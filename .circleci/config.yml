@@ -1,8 +1,8 @@
 ---
 version: 2.1
 orbs:
-  browser-tools: circleci/browser-tools@2.4.2
-  node: circleci/node@7.2.1
+  browser-tools: circleci/browser-tools@2.4.3
+  node: circleci/node@7.3.0
 executors:
   rspec-executor:
     working_directory: ~/figgy
