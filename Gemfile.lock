@@ -1319,7 +1319,7 @@ GEM
     tsort (0.2.0)
     ttfunk (1.8.0)
       bigdecimal (~> 3.1)
-    tus-server (2.3.0)
+    tus-server (3.0.0)
       content_disposition (~> 1.0)
       roda (>= 2.27, < 4)
     tzinfo (2.0.6)
@@ -1531,7 +1531,7 @@ DEPENDENCIES
   sys-filesystem (~> 1.5)
   timecop
   title
-  tus-server (~> 2.3)
+  tus-server (~> 3.0)
   valkyrie (~> 3.7.0)
   valkyrie-derivatives!
   valkyrie-sequel (= 3.0.1)
