@@ -190,7 +190,7 @@ importers:
         version: 4.9.0
       '@nulib/clover':
         specifier: ^4.1.0
-        version: 4.13.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 4.13.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rails/actioncable':
         specifier: ^8.0.0
         version: 8.1.401
@@ -716,8 +716,8 @@ packages:
     resolution: {integrity: sha512-BcXzK/EePnUrtxMOGgQAhGRdYvUN6It9HfbQ4XRjYFyY9P/2U5lGgqg2PqJMOtsaQNHJNKvXiFPbDemzRz3pzg==}
     hasBin: true
 
-  '@nulib/clover@4.13.0':
-    resolution: {integrity: sha512-nbqNhjkwa4Xr+NaOaIDHaE8rasgOZnd6IYRlVvWPEvvYgh5XsK4w+iO+YJ8mmCj4A/p1d+MydHZNwOQI2b4G9g==}
+  '@nulib/clover@4.13.1':
+    resolution: {integrity: sha512-BX13GPhRVaU9Pc20lGIG6ymaiSStRhnl1+9/2U5JPXhWXKztufeMMMIfw6t4UJNnTi8OPrIcCk2yY90Ag666iw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -3599,7 +3599,7 @@ snapshots:
       '@mapnik/core-linux-arm64': 4.4.0
       '@mapnik/core-linux-x64': 4.4.0
 
-  '@nulib/clover@4.13.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@nulib/clover@4.13.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@iiif/parser': 4.0.7
       '@iiif/presentation-3': 1.1.3
