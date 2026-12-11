@@ -590,7 +590,7 @@ GEM
       activesupport
     iiif_manifest (1.7.0)
       activesupport (>= 4)
-    image_processing (2.3.0)
+    image_processing (2.3.1)
     io-console (0.9.5)
     irb (1.19.0)
       pp (>= 0.6.0)
