@@ -567,7 +567,7 @@ GEM
     health-monitor-rails (12.9.0)
       railties (>= 6.1)
     highline (3.0.1)
-    honeybadger (6.10.2)
+    honeybadger (6.10.3)
       logger
       ostruct
     htmlentities (4.4.2)
