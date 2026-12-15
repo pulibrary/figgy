@@ -1,8 +1,8 @@
 require "rails_helper"
 
-RSpec.describe PortionNoteUpdater do 
+RSpec.describe PortionNoteUpdater do
   subject(:updater) { described_class.new(csv_path: csv_file.path) }
-  let(:query_service) { ChangeSetPersister.default.query_service } 
+  let(:query_service) { ChangeSetPersister.default.query_service }
 
   describe "updates is_portion property" do
     let!(:resource_to_update) { FactoryBot.create_for_repository(:scanned_resource, is_portion: nil) }
