@@ -8,12 +8,11 @@ class PortionNoteUpdater
     rows.each do |row|
       row = row.to_h
       next unless row["is_portion"]
-      resources = change_set_persister.query_service.custom_queries.find_by_property(property: :@id, value: row["URL"].split('/').last)
-      resources.each do |resource|
-        change_set = ChangeSet.for(resource)
-        change_set.validate(is_portion: row["is_portion"])
-        change_set_persister.save(change_set: change_set)
-      end
+      resource_id = row["URL"].split('/').last
+      resource = change_set_persister.query_service.find_by(id: resource_id)
+      change_set = ChangeSet.for(resource)
+      change_set.validate(is_portion: ActiveModel::Type::Boolean.new.cast(row["is_portion"]))
+      change_set_persister.save(change_set: change_set)    
     end
   end
 
