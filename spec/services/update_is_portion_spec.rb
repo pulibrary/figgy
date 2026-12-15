@@ -19,12 +19,13 @@ RSpec.describe PortionNoteUpdater do
     after { csv_file.unlink }
 
     it "updates is_portion for rows where is_portion is true" do
-      updater.run!
+      count = updater.run!
       updated = query_service.find_by(id: resource_to_update.id)
       skipped = query_service.find_by(id: resource_to_skip.id)
 
       expect(updated.is_portion).to be(true)
       expect(skipped.is_portion).to be(false)
+      expect(count).to be(2)
     end
   end
 end

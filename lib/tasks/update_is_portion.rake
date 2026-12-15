@@ -5,7 +5,8 @@ namespace :figgy do
       csv_path = ENV["CSV_PATH"]
       abort "usage: CSV_PATH=[csv_path] rake figgy:bulk:update_is_portion" unless csv_path
       updater = PortionNoteUpdater.new(csv_path: csv_path)
-      updater.run!
+      count = updater.run!
+      puts "Successfully updated #{count} resources."
     end
   end
 end
