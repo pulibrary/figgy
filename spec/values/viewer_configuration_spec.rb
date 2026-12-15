@@ -23,8 +23,9 @@ describe ViewerConfiguration do
       expect(described_class.default_values["modules"]["footerPanel"]["options"]).to include(
         "shareEnabled" => true
       )
-      expect(described_class.default_values["modules"]["avCenterPanel"]["options"]).to include(
-        "posterImageExpanded" => true
+      expect(described_class.default_values["modules"]["openSeadragonCenterPanel"]["options"]).to include(
+        "immediateRender" => true,
+        "maxZoomPixelRatio" => 1.0
       )
     end
   end
@@ -40,7 +41,19 @@ describe ViewerConfiguration do
     it "disables the share value" do
       config = described_class.new
       config.disable_share!
-      expect(config.as_json["modules"]["footerPanel"]["options"]["shareEnabled"]).to eq false
+      ["footerPanel", "searchFooterPanel", "mobileFooterPanel"].each do |panel|
+        expect(config.as_json["modules"][panel]["options"]["shareEnabled"]).to eq false
+      end
+    end
+  end
+
+  describe "#disable_downloads!" do
+    it "disables downloads" do
+      config = described_class.new
+      config.disable_downloads!
+      ["footerPanel", "searchFooterPanel", "mobileFooterPanel"].each do |panel|
+        expect(config.as_json["modules"][panel]["options"]["downloadEnabled"]).to eq false
+      end
     end
   end
 end

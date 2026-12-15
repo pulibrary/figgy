@@ -55,9 +55,9 @@ RSpec.describe "ViewerConfiguration requests", type: :request do
 
         response_values = JSON.parse(response.body)
         expect(response_values).to include "modules"
-        expect(response_values["modules"]).to include "footerPanel"
-        expect(response_values["modules"]["footerPanel"]).to include "options"
-        expect(response_values["modules"]["footerPanel"]["options"]).to include "downloadEnabled" => false
+        ["footerPanel", "searchFooterPanel", "mobileFooterPanel"].each do |panel|
+          expect(response_values["modules"][panel]["options"]).to include "downloadEnabled" => false
+        end
       end
 
       context "when authenticated as an administrator" do
