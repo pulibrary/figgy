@@ -1,4 +1,6 @@
-/* global UV, $, createUV */
+/* global $ */
+import { init as initUV, Events as UVEvents, IIIFURLAdapter } from 'universalviewer'
+import 'universalviewer/dist/esm/index.css'
 import CDLTimer from './cdl_timer'
 import IIIFLogo from '../images/iiif-logo.svg'
 import ResponsibleCollectionDescriptionIcon from '../images/statement.png'
@@ -42,7 +44,7 @@ export default class UVManager {
     if (mediaType === 'Video' || mediaType === 'Audio') {
       this.createClover(mediaType)
     } else {
-      this.createUV(graphqlData)
+      this.createUV()
     }
   }
 
@@ -106,27 +108,41 @@ export default class UVManager {
     return this.leafletViewer.loadLeaflet()
   }
 
-  createUV (graphqlData) {
+  createUV () {
     this.remapWindowOpen()
     this.bindResizeUV()
     this.tabManager.onTabSelect(() => setTimeout(() => this.resizeUV(), 100))
     this.uvElement.show()
-    this.uv = createUV('#uv', {
-      root: 'uv',
-      iiifResourceUri: this.manifest,
-      configUri: this.configURI,
-      collectionIndex: Number(this.urlDataProvider.get('c', 0)),
-      manifestIndex: Number(this.urlDataProvider.get('m', 0)),
-      sequenceIndex: Number(this.urlDataProvider.get('s', 0)),
-      canvasIndex: Number(this.urlDataProvider.get('cv', 0)),
-      rangeId: this.urlDataProvider.get('rid', 0),
-      rotation: Number(this.urlDataProvider.get('r', 0)),
-      xywh: this.urlDataProvider.get('xywh', ''),
-      embedded: true
-    }, this.urlDataProvider)
+    this.uv = initUV('uv', this.urlAdapter.getInitialData({ embedded: true }))
+
+    // Keep the URL in sync with the viewer
+    // https://github.com/UniversalViewer/universalviewer/blob/v4.4.4/src/index.html#L858
+    this.urlAdapter.bindTo(this.uv)
+
+    // Replace the configUri option from UV3 with this callback
+    // https://github.com/UniversalViewer/universalviewer/blob/v4.4.4/manual/EVENTS.md#configure
+    this.uv.on(UVEvents.CONFIGURE, ({ cb: callback }) => this.configureUV(callback))
+
+    // Add viewer icons after UV loads a manifest. Needed because actions like
+    // changing volumes loads a new manifest and UV redraws the footer.
+    this.uv.on(UVEvents.CREATED, () => this.addViewerIcons())
     this.cdlTimer = new CDLTimer(this.figgyId)
     this.cdlTimer.initializeTimer()
     this.bindUvClick()
+  }
+
+  // Merges a figgy item's configuration into the UV default config.
+  // Returns the default if a configuration link does not exist.
+  configureUV (mergeConfig) {
+    if (!this.configURI) { return }
+    mergeConfig(this.fetchConfig())
+  }
+
+  // Retrevies a custom configuration from configURI
+  async fetchConfig () {
+    const response = await fetch(this.configURI)
+    if (!response.ok) { throw new Error(`Unable to load viewer config: ${response.status}`) }
+    return response.json()
   }
 
   // Universal Viewer uses window.open for download links, and we want to track
@@ -140,7 +156,7 @@ export default class UVManager {
       }
 
       window.parent.postMessage(message, "*");
-      cachedOpen(url, target, features)
+      return cachedOpen(url, target, features)
     }
   }
 
@@ -248,6 +264,8 @@ export default class UVManager {
   createTakedownElement () {
     const iconElement = document.createElement('a')
     iconElement.className = 'btn imageBtn takedown'
+    // Title used for viewer button tooltips
+    iconElement.title = 'Rights and Permissions'
     iconElement.href = 'https://library.princeton.edu/about/policies/copyright-and-permissions-policies'
     iconElement.target = '_blank'
     iconElement.innerHTML = `<img src="${TakedownLogo}" style="width:25px; height=25px;"/> <span id="takedown-rights">Rights and Permissions</span>`
@@ -257,20 +275,12 @@ export default class UVManager {
   createStatementElement () {
     const iconElement = document.createElement('a')
     iconElement.className = 'btn imageBtn statement'
+    // Title used for viewer button tooltips
+    iconElement.title = 'Responsible Collection Description'
     iconElement.href = 'https://library.princeton.edu/about/responsible-collection-description'
     iconElement.target = '_blank'
     iconElement.innerHTML = `<img src="${ResponsibleCollectionDescriptionIcon}" style="width:25px; height=25px;"/> <span id="responsible-collection-description">Responsible Collection Description</span>`
     return iconElement
-  }
-
-  waitForElementToDisplay (selector, time, callback) {
-    if (document.querySelector(selector) != null) {
-      callback()
-    } else {
-      setTimeout(function () {
-        this.waitForElementToDisplay(selector, time, callback)
-      }.bind(this), time)
-    }
   }
 
   get figgyId () {
@@ -291,7 +301,7 @@ export default class UVManager {
     if (this.isFiggyManifest) {
       return '/viewer/config/' + this.manifest.replace('/manifest', '').replace(/.*\//, '') + '.json'
     } else {
-      return this.urlDataProvider.get('config')
+      return this.urlAdapter.get('config')
     }
   }
 
@@ -306,7 +316,6 @@ export default class UVManager {
     this.uvElement.width(windowWidth)
     this.uvElement.height(windowHeight - titleHeight - tabHeight)
     this.uvElement.children('div').height(windowHeight - titleHeight - tabHeight)
-    this.waitForElementToDisplay('button.share', 1000, this.addViewerIcons.bind(this))
     if (this.uv) { this.uv.resize() }
   }
 
@@ -330,12 +339,13 @@ export default class UVManager {
     })
   }
 
-  get urlDataProvider () {
-    return new UV.URLDataProvider(false)
+  get urlAdapter () {
+    this._urlAdapter ||= new IIIFURLAdapter()
+    return this._urlAdapter
   }
 
   get manifest () {
-    return this.urlDataProvider.get('manifest')
+    return this.urlAdapter.get('manifest')
   }
 
   get uvElement () {
