@@ -175,15 +175,7 @@ class ApplicationController < ActionController::Base
     # Construct a viewer configuration with downloads disabled
     # @return [ViewerConfiguration]
     def downloads_disabled_uv_config
-      ViewerConfiguration.new(
-        modules: {
-          footerPanel: {
-            options: {
-              downloadEnabled: false
-            }
-          }
-        }
-      )
+      ViewerConfiguration.new.tap(&:disable_downloads!)
     end
 
     def default_exhibit_uv_config
@@ -191,15 +183,7 @@ class ApplicationController < ActionController::Base
     end
 
     def downloads_disabled_exhibit_uv_config
-      ExhibitViewerConfiguration.new(
-        modules: {
-          footerPanel: {
-            options: {
-              downloadEnabled: false
-            }
-          }
-        }
-      )
+      ExhibitViewerConfiguration.new.tap(&:disable_downloads!)
     end
 
     # Its important that the location is NOT stored if:
