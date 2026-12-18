@@ -29,14 +29,7 @@ class ViewerConfiguration < ActiveSupport::HashWithIndifferentAccess
             "shareEnabled" => true
           }
         },
-        "avCenterPanel" =>
-        {
-          "options" =>
-          {
-            "posterImageExpanded" => true
-          }
-        },
-        "seadragonCenterPanel" =>
+        "openSeadragonCenterPanel" =>
         {
           "options" =>
           {
@@ -50,7 +43,7 @@ class ViewerConfiguration < ActiveSupport::HashWithIndifferentAccess
 
   # Constructor
   # @param values [Hash] configuration options for the Universal Viewer
-  # @see https://github.com/UniversalViewer/universalviewer/wiki/Configuration
+  # @see https://github.com/UniversalViewer/universalviewer/blob/dev/manual/CONFIG.md
   def initialize(values = {})
     build_values = self.class.default_values.deep_merge(values.with_indifferent_access)
 
@@ -59,6 +52,24 @@ class ViewerConfiguration < ActiveSupport::HashWithIndifferentAccess
 
   # Disables sharing.
   def disable_share!
-    self["modules"]["footerPanel"]["options"]["shareEnabled"] = false
+    set_footer_option("shareEnabled", false)
   end
+
+  # Disables downloads.
+  def disable_downloads!
+    set_footer_option("downloadEnabled", false)
+  end
+
+  private
+
+    def set_footer_option(option, value)
+      footer_panels.each do |panel|
+        deep_merge!("modules" => { panel => { "options" => { option => value } } })
+      end
+    end
+
+    def footer_panels
+      # UV4 renders muliple footers with their own options
+      ["footerPanel", "searchFooterPanel", "mobileFooterPanel"]
+    end
 end

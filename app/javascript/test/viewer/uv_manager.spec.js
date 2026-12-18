@@ -2,7 +2,13 @@ import UVManager from '../../viewer/uv_manager'
 import LeafletViewer from '../../viewer/leaflet_viewer'
 import jQ from 'jquery'
 import { act } from 'react'
+import { init as initUV, IIIFURLAdapter } from 'universalviewer'
 vi.mock('viewer/cdl_timer')
+vi.mock('universalviewer', () => ({
+  init: vi.fn(),
+  IIIFURLAdapter: vi.fn(),
+  Events: { CONFIGURE: 'configure', CREATED: 'created' }
+}))
 describe('UVManager', () => {
   const initialHTML =
     '<h1 id="title" class="lux-heading h1" style="display: none;"></h1>' +
@@ -36,12 +42,6 @@ describe('UVManager', () => {
       global.$.mockClear()
       delete global.$
     }
-    if (global.UV !== undefined) {
-      delete global.UV
-    }
-    if (global.createUV !== undefined) {
-      delete global.createUV
-    }
   })
   function mockJquery () {
     // Mock jQuery
@@ -58,6 +58,7 @@ describe('UVManager', () => {
     })
   }
 
+  let urlAdapter, uv, uvListeners
   function mockUvProvider (externalManifest = false, authToken = null) {
     const getResult = vi.fn().mockImplementation(function (k) {
       if (k === 'manifest') {
@@ -75,12 +76,11 @@ describe('UVManager', () => {
       } else { return null }
     })
 
-    // This makes it so global.UV.URLDataProvider.get returns our mock data.
-    const provider = vi.fn().mockImplementation(function () {
-      return { get: getResult }
-    })
-    global.UV = { URLDataProvider: provider }
-    global.createUV = vi.fn()
+    urlAdapter = { get: getResult, getInitialData: vi.fn((overrides) => overrides), bindTo: vi.fn() }
+    IIIFURLAdapter.mockImplementation(function () { return urlAdapter })
+    uvListeners = {}
+    uv = { on: vi.fn((event, callback) => { uvListeners[event] = callback }), resize: vi.fn() }
+    initUV.mockReturnValue(uv)
     // Allow window location assign
     const location = window.location
     vi.spyOn(location, 'assign').mockImplementation(() => true)

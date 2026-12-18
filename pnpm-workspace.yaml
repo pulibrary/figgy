@@ -4,5 +4,5 @@
 minimumReleaseAge: 5760
 
 strictDepBuilds: true
-allowBuilds: { '@mapnik/mapnik': true, '@parcel/watcher': false, core-js: true, esbuild: true }
+allowBuilds: { '@mapnik/mapnik': true, '@parcel/watcher': false, canvas: false, core-js: true, es5-ext: false, esbuild: true }
 publicHoistPattern: ['@mapnik/core-*']
