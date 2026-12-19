@@ -18,7 +18,7 @@
   "dependencies": {
     "@google-cloud/functions-framework": "^5.0.5",
     "@google-cloud/pubsub": "^6.0.0",
-    "@google-cloud/storage": "^8.0.0"
+    "@google-cloud/storage": "^9.0.0"
   },
   "optionalDependencies": {
     "fsevents": "^2.3.2"
