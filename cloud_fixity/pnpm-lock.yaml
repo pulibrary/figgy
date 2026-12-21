@@ -13,7 +13,7 @@ importers:
         version: 5.0.5
       '@google-cloud/pubsub':
         specifier: ^6.0.0
-        version: 6.5.0
+        version: 6.5.2
       '@google-cloud/storage':
         specifier: ^8.0.0
         version: 8.4.0
@@ -67,8 +67,8 @@ packages:
     resolution: {integrity: sha512-HlBt8JEceIJX9pgikVavq+6umuiEqc1loRwPPJgE8WNiRx1IgAyk9ohhwXwskFbPdzScpb/NKnSQOPy6lJYLFA==}
     engines: {node: '>=22'}
 
-  '@google-cloud/pubsub@6.5.0':
-    resolution: {integrity: sha512-4E38PMp3WbZyso7lH6VHeTU8HVIX9nqVx6KNZ2JZiWdqno+BQHC4CMcMznhq3HOHRGkFv0G1xiu0+/RhBTv/hA==}
+  '@google-cloud/pubsub@6.5.2':
+    resolution: {integrity: sha512-VW0lWDFzatC2VlfeCBW1cht6IsGwpGPqdqoOxSQ7lvMJGd0Zfz6Fi9gWeaxyw/PX0SUEzP7iq+MizIUyWYWz9w==}
     engines: {node: '>=22'}
 
   '@google-cloud/storage@8.4.0':
@@ -607,8 +607,8 @@ packages:
     resolution: {integrity: sha512-srwp45k3yG3hyZhE/RphOhRyFO5bEW7uSKtDfJ8qBL76bgP7gRO16rFbXAF1yzltPPaPLzSG+irOCrtnMONiQg==}
     engines: {node: '>=22'}
 
-  google-gax@6.18.0:
-    resolution: {integrity: sha512-gv5OTOQ0RDINe2RaXLzYjssxi8C7HmrP+lDOZUFYEr9bXtz5NKF/HprcvjgYQRxxj9C9BA6Gk41eryZQHlcVig==}
+  google-gax@6.18.1:
+    resolution: {integrity: sha512-lERnZaz76OyOK+B6BEvTyqqUJUKtR1i4ktKalY9QCfRbW1TmrT/SbbxNHMbzjLTRA3vGbzBeEGGb8PGD/FtXxg==}
     engines: {node: '>=22'}
 
   google-logging-utils@2.4.0:
@@ -1308,11 +1308,11 @@ snapshots:
 
   '@google-cloud/pubsub-api@0.7.0':
     dependencies:
-      google-gax: 6.18.0
+      google-gax: 6.18.1
     transitivePeerDependencies:
       - supports-color
 
-  '@google-cloud/pubsub@6.5.0':
+  '@google-cloud/pubsub@6.5.2':
     dependencies:
       '@google-cloud/paginator': 7.3.0
       '@google-cloud/precise-date': 6.3.0
@@ -1325,7 +1325,7 @@ snapshots:
       arrify: 2.0.1
       extend: 3.0.2
       google-auth-library: 11.4.0
-      google-gax: 6.18.0
+      google-gax: 6.18.1
       google-logging-utils: 2.4.0
       heap-js: 2.7.3
       is-stream-ended: 0.1.4
@@ -1857,7 +1857,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  google-gax@6.18.0:
+  google-gax@6.18.1:
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@grpc/proto-loader': 0.8.1
