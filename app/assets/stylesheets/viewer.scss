@@ -44,10 +44,6 @@ body {
   padding-left: 5px;
 }
 
-.uv .mobileFooterPanel #takedown-rights {
-    font-size: 10px;
-}
-
 h1 {
   font-family: "Dejavu Sans", Helvetica, sans-serif;
   color: #337ab7;
@@ -58,13 +54,47 @@ h1 {
   font-weight: inherit;
   line-height: 1.2;
 }
+
+// Add padding below the UV icons
+.uv .uv-iiif-extension-host .mainPanel {
+  padding-bottom: 0;
+}
+
+// Show the button labels by default
+.uv .footerPanel .options .btn:not(.fullScreen, .exitFullscreen) .sr-only {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+}
+
+// Hide the "Sort by: Date / Volume" control
+.options .left .treeView {
+  display: none !important;
+}
+
+// Align the image select box
+.uv .headerPanel .options .centerOptions .image-selectionbox-options {
+  margin: 5px 0 0 5px;
+}
+
 .uv .mobileFooterPanel {
+  // In mobile view, only show the icons.
+  // Otherwise, there isn't room and options are truncated.
   #takedown-rights, #responsible-collection-description {
-    font-size: 10px;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 
-  .options.minimiseButtons {
-    width: auto;
+  .main-options .btn {
+    padding-left: 0;
+    padding-right: 0;
   }
 }
 
@@ -87,6 +117,11 @@ h1 {
 .uv.clover-viewer {
   background-color: white;
   height: 100vh;
+
+  // Changes in UV4 cause Clover inherit a black background
+  > div {
+    background: white;
+  }
 
   // Do not display audio range start times.
   // For Figgy manifests, these are set to 0:00
