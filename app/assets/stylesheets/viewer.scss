@@ -75,6 +75,11 @@ h1 {
   display: none !important;
 }
 
+// Align the image select box
+.uv .headerPanel .options .centerOptions .image-selectionbox-options {
+  margin: 5px 0 0 5px;
+}
+
 .uv .mobileFooterPanel {
   // In mobile view, only show the icons.
   // Otherwise, there isn't room and options are truncated.
