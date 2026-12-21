@@ -70,6 +70,11 @@ h1 {
   clip: auto;
 }
 
+// Hide the "Sort by: Date / Volume" control
+.options .left .treeView {
+  display: none !important;
+}
+
 .uv .mobileFooterPanel {
   // In mobile view, only show the icons.
   // Otherwise, there isn't room and options are truncated.
