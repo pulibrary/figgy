@@ -37,7 +37,7 @@
     "postcss-import": "^17.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "sass": "^1.74.1",
+    "sass": "^2.0.0",
     "trix": "^2.1.18",
     "unfetch": "^5.0.0",
     "universalviewer": "^4.4.4",
