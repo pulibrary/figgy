@@ -169,6 +169,13 @@ class ManifestBuilder
       false
     end
 
+    # Properties to keep when this node is an item in a collection.
+    # Latest version of the iiif_manifest gem only keeps id, type. and label
+    # @return [Array<String>]
+    def collection_item_properties
+      ["description", "thumbnail"]
+    end
+
     ##
     # Helper method for generating the URL to the resource manifest
     # @return [String]
@@ -276,26 +283,6 @@ class ManifestBuilder
 
   # Wraps a Collection Resource for building Manifests
   class CollectionNode < RootNode
-    # Collections should not have FileSets as members
-    # @return [Array]
-    def file_set_presenters
-      []
-    end
-
-    def work_presenters
-      @work_presenters ||=
-        begin
-          output = super
-          output.presence || FalseEmpty.new
-        end
-    end
-
-    class FalseEmpty < Array
-      def empty?
-        false
-      end
-    end
-
     # Attempt to delegate the description to the CollectionDecorator
     # @return [String]
     def description

@@ -163,8 +163,11 @@ RSpec.describe ManifestBuilderV3 do
         expect(output).to be_kind_of Hash
         expect(output["summary"]["eng"]).to eq ["Test Description"]
         expect(output["type"]).to eq "Collection"
-        expect(output["manifests"].length).to eq 1
-        expect(output["manifests"][0]["id"]).to eq "http://www.example.com/concern/scanned_maps/#{volume1.id}/manifest"
+        expect(output["items"].length).to eq 1
+        expect(output["items"][0]["type"]).to eq "Manifest"
+        expect(output["items"][0]["id"]).to eq "http://www.example.com/concern/scanned_maps/#{volume1.id}/manifest"
+        file_set_id = child.member_ids.first
+        expect(output["items"][0]["thumbnail"][0]["id"]).to eq "http://www.example.com/image-service/#{file_set_id}/full/!200,150/0/default.jpg"
 
         # Validate manifest
         expect(JSON::Validator.fully_validate(schema, output)).to be_empty
