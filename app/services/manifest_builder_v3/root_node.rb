@@ -171,6 +171,13 @@ class ManifestBuilderV3
       file_set_presenter&.display_content&.label
     end
 
+    # Properties to keep when this node is an item in a collection.
+    # Latest version of the iiif_manifest gem only keeps id, type. and label
+    # @return [Array<String>]
+    def collection_item_properties
+      ["thumbnail"]
+    end
+
     ##
     # Helper method for generating the URL to the resource manifest
     # @return [String]

@@ -11,7 +11,7 @@ RSpec.describe ManifestBuilder do
                                      identifier: "ark:/88435/5m60qr98h",
                                      viewing_direction: "right-to-left")
   end
-  let(:child) { FactoryBot.create_for_repository(:scanned_resource, files: [file]) }
+  let(:child) { FactoryBot.create_for_repository(:scanned_resource, files: [file], description: "Volume description") }
   it "builds a IIIF collection" do
     output = manifest_builder.build
     expect(output).to be_kind_of Hash
@@ -24,6 +24,7 @@ RSpec.describe ManifestBuilder do
     expect(output["manifests"][0]["@id"]).to eq "http://www.example.com/concern/scanned_resources/#{child.id}/manifest?flatten=true"
     expect(output["manifests"][0]["viewingHint"]).to be_nil
     expect(output["manifests"][0]["metadata"]).to be_nil
+    expect(output["manifests"][0]["description"]).to eq ["Volume description"]
     expect(output["seeAlso"]).to include "@id" => "http://www.example.com/catalog/#{scanned_resource.id}.jsonld", "format" => "application/ld+json"
     expect(output["rendering"]).to include "@id" => "http://arks.princeton.edu/ark:/88435/5m60qr98h", "format" => "text/html"
     expect(output["license"]).to eq RightsStatements.no_known_copyright.to_s
