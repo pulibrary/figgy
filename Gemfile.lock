@@ -350,7 +350,7 @@ GEM
       msgpack
     datadog-ruby_core_source (3.5.8)
     date (3.7.1)
-    debug (1.13.1)
+    debug (1.13.2)
       irb (~> 1.17)
       reline (>= 0.3.8)
     declarative (0.0.20)
@@ -1195,7 +1195,7 @@ GEM
       ffi (~> 1.12)
       logger
     ruby2_keywords (0.0.5)
-    rubyzip (3.7.1)
+    rubyzip (3.8.0)
     sass-embedded (1.109.0-arm64-darwin)
       google-protobuf (~> 4.31)
     sass-embedded (1.109.0-x86_64-darwin)
