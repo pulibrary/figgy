@@ -1195,7 +1195,7 @@ GEM
       ffi (~> 1.12)
       logger
     ruby2_keywords (0.0.5)
-    rubyzip (3.8.0)
+    rubyzip (3.9.0)
     sass-embedded (1.109.0-arm64-darwin)
       google-protobuf (~> 4.31)
     sass-embedded (1.109.0-x86_64-darwin)
