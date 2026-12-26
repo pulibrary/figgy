@@ -190,7 +190,7 @@ importers:
         version: 4.9.0
       '@nulib/clover':
         specifier: ^4.1.0
-        version: 4.16.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.183.2)
+        version: 4.16.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.183.2)
       '@rails/actioncable':
         specifier: ^8.0.0
         version: 8.1.401
@@ -918,8 +918,8 @@ packages:
     peerDependencies:
       three: '>= 0.159.0'
 
-  '@nulib/clover@4.16.4':
-    resolution: {integrity: sha512-9AoXT0bqcSVfpyhaXc/7fENJfu45ONISGhgjc38Zo7z4b1mJkNSwF5pcmluH1/nFaWV7oxuq2eZOBcQ/Un6FXA==}
+  '@nulib/clover@4.16.5':
+    resolution: {integrity: sha512-LznNJOv2iUK2jLLIoMUCyPAL01VOXhpZp3qjcbg/x0QhbsiZ14RACk3mrw2vF2kU4Lqvr396SuD1MRxc6HTWzw==}
     hasBin: true
     peerDependencies:
       '@modelcontextprotocol/server': ^2.0.0
@@ -5111,7 +5111,7 @@ snapshots:
       promise-worker-transferable: 1.0.4
       three: 0.183.2
 
-  '@nulib/clover@4.16.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.183.2)':
+  '@nulib/clover@4.16.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.183.2)':
     dependencies:
       '@iiif/parser': 4.0.7
       '@iiif/presentation-3': 1.1.3
