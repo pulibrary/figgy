@@ -196,16 +196,16 @@ importers:
         version: 8.1.401
       '@uppy/core':
         specifier: ^6.3.2
-        version: 6.4.0
+        version: 6.5.0
       '@uppy/drag-drop':
         specifier: ^6.0.2
-        version: 6.0.2(@uppy/core@6.4.0)
+        version: 6.0.2(@uppy/core@6.5.0)
       '@uppy/status-bar':
         specifier: ^6.0.1
-        version: 6.0.2(@uppy/core@6.4.0)
+        version: 6.0.3(@uppy/core@6.5.0)
       '@uppy/tus':
         specifier: ^6.0.1
-        version: 6.0.2(@uppy/core@6.4.0)
+        version: 6.0.3(@uppy/core@6.5.0)
       '@vitejs/plugin-vue':
         specifier: ^6.0.0
         version: 6.1.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(less@4.9.1(supports-color@8.1.1))(sass@2.3.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3))
@@ -1279,23 +1279,23 @@ packages:
   '@universalviewer/uv-ebook-components@1.0.2':
     resolution: {integrity: sha512-N27dNj8GRATz2J9MRrtAPEmoJB8zqmzxN+cAqAxCT8dCtmKaYVT7c2doOE9qwuLw7TYwa7hJBihu+Qld1NlKFg==}
 
-  '@uppy/core@6.4.0':
-    resolution: {integrity: sha512-ciXJoStThdZYm27uzSwLZJGtgIYu0UOQtWIheWrEB4wqtPW2mvbI5LjFCCKLInaaWJS3zZl0tD6d9ilewu+w5Q==}
+  '@uppy/core@6.5.0':
+    resolution: {integrity: sha512-4uQ9kIQ/tqnBB0Zi8V2Hw8n+mPF0WZo691RfFN2jmsvD9aRnWpaF71DpAp34H+kpQrEMfvUAgb7HJkXRb2Tkkg==}
 
   '@uppy/drag-drop@6.0.2':
     resolution: {integrity: sha512-6VORNkp2cWiCAQQ5Te3/MJwJPTEmNpuczqQrWEcmMxaxHB5ZsSuRjXEGOFoaXmlII1CTDIR+2drtgKiqw3UtNg==}
     peerDependencies:
       '@uppy/core': ^6.3.1
 
-  '@uppy/status-bar@6.0.2':
-    resolution: {integrity: sha512-HbfafGCAp6W2JKBNIh0BkRqkIoYgjh69ZclM6QoACpmoUnqlspmQC+DvhLBfqktNxTpGFjNmfNkpCSk9OyhxMw==}
+  '@uppy/status-bar@6.0.3':
+    resolution: {integrity: sha512-XBLqqRLq/Sbbti9Yl8InQ1RWs3J0rl6GXEKxxWmzge0sCpmvNT3QehpapMxJXe8LDwrjlNFw81+QoDbGhiA9PA==}
     peerDependencies:
-      '@uppy/core': ^6.4.0
+      '@uppy/core': ^6.5.0
 
-  '@uppy/tus@6.0.2':
-    resolution: {integrity: sha512-2GZNd4FSI+Ypqe747oG9exRKLFyMmrGbt0xztnTQI83wYjpp8bNyqFd01Byvrw/hU2hJxMTt3P2x8vgtUSRqCQ==}
+  '@uppy/tus@6.0.3':
+    resolution: {integrity: sha512-lg4KbQJ6LmyrPZ3iyRnCm2wdCbcRl21Svd3l3h5ihfBHaAa14/LO6/MAkTGyXF0g9EwQCsx6cqKA2kXGV0pWRg==}
     peerDependencies:
-      '@uppy/core': ^6.4.0
+      '@uppy/core': ^6.5.0
 
   '@vitejs/plugin-vue@6.1.2':
     resolution: {integrity: sha512-y8jggAgWIHNKA9/L15iEosqYrxIev4pj2akrYMfJ2VSLpLjRSJOakEj36g/QF1pxwN+I68B1PfayJ6kPREBdAA==}
@@ -5400,7 +5400,7 @@ snapshots:
       '@universalviewer/epubjs': 0.3.85-uv.17
       jszip: 3.10.2
 
-  '@uppy/core@6.4.0':
+  '@uppy/core@6.5.0':
     dependencies:
       '@transloadit/prettier-bytes': 2.0.0
       classnames: 2.5.1
@@ -5414,25 +5414,25 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@uppy/drag-drop@6.0.2(@uppy/core@6.4.0)':
+  '@uppy/drag-drop@6.0.2(@uppy/core@6.5.0)':
     dependencies:
-      '@uppy/core': 6.4.0
+      '@uppy/core': 6.5.0
       preact: 10.29.8
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@uppy/status-bar@6.0.2(@uppy/core@6.4.0)':
+  '@uppy/status-bar@6.0.3(@uppy/core@6.5.0)':
     dependencies:
       '@transloadit/prettier-bytes': 2.0.0
-      '@uppy/core': 6.4.0
+      '@uppy/core': 6.5.0
       classnames: 2.5.1
       preact: 10.29.8
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@uppy/tus@6.0.2(@uppy/core@6.4.0)':
+  '@uppy/tus@6.0.3(@uppy/core@6.5.0)':
     dependencies:
-      '@uppy/core': 6.4.0
+      '@uppy/core': 6.5.0
       tus-js-client: 4.3.1
 
   '@vitejs/plugin-vue@6.1.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(less@4.9.1(supports-color@8.1.1))(sass@2.3.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3))':
