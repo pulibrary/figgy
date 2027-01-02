@@ -949,8 +949,8 @@ GEM
     orm_adapter (0.5.0)
     os (1.1.4)
     ostruct (0.6.3)
-    parallel (2.3.0)
-    parallel_tests (5.10.0)
+    parallel (2.3.1)
+    parallel_tests (5.11.0)
       parallel
     parlour (9.1.2)
       commander (~> 5.0)
@@ -1195,7 +1195,7 @@ GEM
       ffi (~> 1.12)
       logger
     ruby2_keywords (0.0.5)
-    rubyzip (3.9.0)
+    rubyzip (3.10.1)
     sass-embedded (1.109.0-arm64-darwin)
       google-protobuf (~> 4.31)
     sass-embedded (1.109.0-x86_64-darwin)
